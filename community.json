@@ -3558,6 +3558,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "local-browser-mcp",
+    "name": "本机浏览器桥接 MCP",
+    "nameEn": "Local Browser MCP",
+    "author": "yangdw2024",
+    "description": "通过 CDP 将 DSH 连接到本机已安装的 Chrome、Edge 或 Brave 浏览器，内置 21 个工具（含科研隔离窗口、域名最小权限拦截、链接提取与鉴权下载、Cloudflare/验证码人工接管等待及 Gemini Web 单次调用），并附带设置页浏览器切换面板。",
+    "descriptionEn": "Connects DSH to your existing local Chrome, Edge, or Brave browser over CDP with 21 native tools: isolated research profile, least-privilege domain guardrails, link extraction, confined authenticated downloads, Cloudflare/CAPTCHA human-in-the-loop waiting, Gemini Web recipe, and a Local browser settings panel.",
+    "repo": "https://github.com/yangdw2024/local-browser-mcp",
+    "npm": "local-browser-mcp",
+    "version": "0.8.1",
+    "category": "tools",
+    "subcategory": "browser"
+  },
+  {
     "id": "rss-pal-dsh",
     "name": "RSS Pal",
     "nameEn": "RSS Pal",
