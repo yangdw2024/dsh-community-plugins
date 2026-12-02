@@ -2037,6 +2037,19 @@
     "subcategory": "external-ai"
   },
   {
+    "id": "dsh-omni-find",
+    "name": "Omni Find 无损会话搜索",
+    "nameEn": "DSH Omni Find",
+    "author": "yangdw2024",
+    "description": "基于 CSS Custom Highlight API 的无损会话内查找聚光灯搜索栏：支持拖拽与最近搜索历史、区分大小写/全词/正则模式、会话与全页范围切换、可展开命中上下文列表、流式输出实时同步及右侧迷你进度刻度条。",
+    "descriptionEn": "Non-destructive Spotlight search bar for DSH conversations using the CSS Custom Highlight API: draggable bar with recent queries, case-sensitive, whole-word, and regex modes, conversation/page scope toggle, expandable match context list, live streaming sync, and right-edge minimap markers.",
+    "repo": "https://github.com/yangdw2024/dsh-omni-find",
+    "npm": "dsh-omni-find",
+    "version": "1.1.2",
+    "category": "ui",
+    "subcategory": "chat"
+  },
+  {
     "id": "dsh-origin-rvc-check",
     "name": "原产地区域价值成分台账核对",
     "nameEn": "Origin RVC Register Check",
