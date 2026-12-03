@@ -3566,7 +3566,7 @@
     "descriptionEn": "Connects DSH to your existing local Chrome, Edge, or Brave browser over CDP with 21 native tools: isolated research profile, least-privilege domain guardrails, link extraction, confined authenticated downloads, Cloudflare/CAPTCHA human-in-the-loop waiting, Gemini Web recipe, and a Local browser settings panel.",
     "repo": "https://github.com/yangdw2024/local-browser-mcp",
     "npm": "local-browser-mcp",
-    "version": "0.8.1",
+    "version": "0.8.2",
     "category": "tools",
     "subcategory": "browser"
   },
