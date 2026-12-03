@@ -3558,6 +3558,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "omni-desktop-mcp",
+    "name": "Omni Desktop 桌面自动化 MCP",
+    "nameEn": "Omni Desktop MCP",
+    "author": "yangdw2024",
+    "description": "面向 Windows 桌面自动化的 DSH 桥接包（仅支持 Windows；macOS/Linux 为实验性桩，不支持实际控制）。本 npm 包仅含 DSH 挂载桥接与配置卡片，使用前需在系统 PATH 对应的 Python 3.10+ 环境中另行执行 `pip install \"omni-desktop-mcp[full]\"`，未安装时 MCP 工具不可用。安装后端后提供 desktop_observe、desktop_act、desktop_status 三个工具（COM UIA 增量树、PrintWindow 后台截屏、RapidOCR/WinRT OCR、OpenCV 图标匹配、SoM 网格、Macro v2 剧本、富剪贴板与 JSONL 审计）。",
+    "descriptionEn": "DSH bridge bundle for Windows desktop automation (Windows only; macOS/Linux are experimental stubs). This npm package contains only the DSH bridge and config card: you must separately install Python 3.10+ on PATH and run `pip install \"omni-desktop-mcp[full]\"` before desktop_observe, desktop_act, and desktop_status become available (COM UIA diffs, PrintWindow background capture, RapidOCR/WinRT OCR, OpenCV template matching, SoM grid, Macro v2 playbooks, rich clipboard, and JSONL audit logs).",
+    "repo": "https://github.com/yangdw2024/omni-desktop-mcp",
+    "npm": "@yangdw2024/omni-desktop-mcp",
+    "version": "0.3.1",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "rss-pal-dsh",
     "name": "RSS Pal",
     "nameEn": "RSS Pal",
