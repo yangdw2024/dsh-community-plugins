@@ -3540,7 +3540,7 @@
     "descriptionEn": "Zero-hardcoding skill bundle and Bash/Python stdlib toolkit for SSH HPC clusters (SGE, Slurm, PBS): SSH onboarding and login-node safety rules, .fchk/.fch property parser, Gaussian 16 workflow input generator (Opt+Freq, TD-DFT, S1 opt, reorganization energy, dimer coupling), Marcus charge-transfer kinetics calculator, and 11-mode queued Multiwfn_noGUI batch runner.",
     "repo": "https://github.com/yangdw2024/hpc-quantchem-workflow",
     "npm": "@yangdw2024/hpc-quantchem-workflow",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "category": "tools",
     "subcategory": "dev"
   },
@@ -3553,7 +3553,7 @@
     "descriptionEn": "Zero-hardcoding skill bundle and Slurm scripts for university Web HPC portals (KKVIEW, Sugon AC Console, Open OnDemand, Donau, LiCO): persistent CDP browser launch and xterm.js bridging guide, read-only cluster probe, shared-account guardrails, unified submitters for Gaussian 16, ORCA, GROMACS, VASP, CP2K, and LAMMPS, plus Multiwfn/VMD ESP post-processing.",
     "repo": "https://github.com/yangdw2024/hpc-web-copilot",
     "npm": "@yangdw2024/hpc-web-copilot",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "category": "tools",
     "subcategory": "dev"
   },
