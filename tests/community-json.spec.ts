@@ -1,9 +1,3 @@
-/**
- * Data-source contract: community.json is the single source of the DSH
- * Market store plugin list (market-build emits manifest/plugins.json from
- * it). Every entry must satisfy the index contract so the market surfaces
- * never see malformed records.
- */
 import { describe, expect, it } from 'vitest'
 import entries from '../community.json'
 

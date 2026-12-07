@@ -24,8 +24,7 @@ jobs:
               return;
             }
 
-            // Routing config from the base branch (trusted code): a pull request
-            // cannot change the routes that govern it.
+            // Read routing config from the trusted base branch; a pull request cannot change its own routes.
             let routes = [];
             let defaultRoute = null;
             try {
@@ -46,7 +45,6 @@ jobs:
               return;
             }
 
-            // Changed files (paginated, capped at 300).
             const files = [];
             for (let page = 1; page <= 3; page++) {
               const pageData = await github.rest.pulls.listFiles({
@@ -64,7 +62,7 @@ jobs:
             console.log('PR #' + pr.number + ': ' + files.length + ' changed files.');
 
             const globToRegExp = (pattern) => {
-              // Escape the regex metacharacters, leaving * and ? for the glob tokens.
+              // Keep * and ? as glob tokens.
               const escaped = pattern.replace(/[.+^${}()|[\]\\]/g, '\\$&');
               const tokenized = escaped
                 .replace(/\*\*/g, '\u0000')
@@ -101,8 +99,7 @@ jobs:
               }
             }
 
-            // Nothing matched: fall back to the default owner so no pull request
-            // is left without an assignee.
+            // Fall back to the default route so a matching pull request still gets an assignee.
             const chosen = matched.length > 0 ? matched : (defaultRoute ? [defaultRoute] : []);
             if (chosen.length === 0) {
               console.log('PR #' + pr.number + ': no route matched.');
