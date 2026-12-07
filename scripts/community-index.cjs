@@ -1,19 +1,4 @@
 #!/usr/bin/env node
-/**
- * Validate the community plugin index: the only source is community.json in
- * this repository. market-build turns that file into manifest/plugins.json for
- * the Workshop store card and the dsh-market.com site; every entry points at
- * the contributor's own repository — this repository never vendors their code.
- *
- * Entries are stored in ascending `id` order, and the array order is the store
- * order. Keeping the entries sorted is what makes a registration a single-point
- * insert instead of a tail append: two concurrent pull requests then touch
- * different parts of the file and merge without a conflict.
- *
- * Usage:
- *   node scripts/community-index            # validate
- *   node scripts/community-index --check    # same; exits 1 on failure (CI)
- */
 'use strict'
 
 const fs = require('node:fs')
@@ -22,24 +7,16 @@ const path = require('node:path')
 const ROOT = path.resolve(__dirname, '..')
 const JSON_FILE = path.join(ROOT, 'community.json')
 
-/** https://-only repository URLs limited to path-safe characters (the market
- * turns them into shell commands, so no whitespace or shell metacharacters). */
+/** Market turns repository URLs into shell commands, so only path-safe characters are accepted. */
 const REPO_RE = /^https:\/\/[A-Za-z0-9._~\/-]+$/
-/** npm package names (optionally scoped). */
 const NPM_RE = /^(@[a-z0-9][a-z0-9._-]*\/)?[a-z0-9][a-z0-9._-]*$/
 
-/** Required entry fields. */
 const REQUIRED = ['id', 'name', 'nameEn', 'author', 'repo']
-/** Optional entry fields. */
 const OPTIONAL = ['description', 'descriptionEn', 'npm', 'version', 'category', 'subcategory']
-/** An exact SemVer version, the only shape the official plugin market index can
- * install from: it is applied verbatim as `<npm>@<version>`. */
+/** Applied verbatim as `<npm>@<version>`, so only exact SemVer is installable. */
 const SEMVER_RE = /^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/u
-/** Stable category ids rendered as filter pills on the market surfaces. */
 const CATEGORIES = ['ui', 'agent', 'tools', 'knowledge', 'integration', 'security', 'utility']
-/** Second-level classification: the legal subcategory ids per category, also
- * rendered as a filter pill row beneath the category row. An entry may set a
- * subcategory only when it has a category, and only from its category's list. */
+/** Subcategories are category-scoped: an entry may set one only alongside its category. */
 const SUBCATEGORIES = {
   ui: ['terminal', 'chat', 'render', 'panel'],
   agent: ['preset'],
@@ -50,13 +27,7 @@ const SUBCATEGORIES = {
   utility: ['cleanup', 'stats', 'notify', 'net'],
 }
 
-/**
- * Entries must ascend by `id`. The array order is the store order, so this is
- * a data contract rather than cosmetics: it is what keeps a registration a
- * one-point insert that merges beside every other open registration.
- * @param raw - the parsed array, whose members are already known to be objects.
- * @throws when two neighbours are out of order.
- */
+/** Descending ids would break the one-point merge contract. */
 function assertSortedById(raw) {
   for (let i = 1; i < raw.length; i++) {
     const previous = raw[i - 1].id
@@ -69,11 +40,6 @@ function assertSortedById(raw) {
   }
 }
 
-/**
- * Validate the parsed community.json body.
- * @param raw - the parsed JSON value.
- * @throws when the body violates the index contract.
- */
 function validateEntries(raw) {
   if (!Array.isArray(raw) || raw.length === 0) {
     throw new Error('community.json: expected a non-empty array of entries')

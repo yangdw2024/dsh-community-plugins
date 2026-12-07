@@ -1705,6 +1705,19 @@
     "subcategory": "render"
   },
   {
+    "id": "dsh-lovideo",
+    "name": "lovideo 视频",
+    "nameEn": "lovideo Video",
+    "author": "oceanz0312",
+    "description": "在 DeepSeek Harness 对话中用一句话制作多种风格的动态视频：内置「lovideo 导演」预设、侧栏作品管理页与 9 个工具，支持 https://lovideo.ai 平台风格（登录后免费使用，本机运行风格包脚本）、16:9 / 9:16 / 3:4 本机 Chrome 与 ffmpeg 逐帧渲染、离线或云端配音与配乐、参考视频风格蒸馏，以及 MP4 与剪映工程导出。首次使用需按需下载渲染环境（约 150–180 MB，含浏览器、ffmpeg、字体）及默认离线配音与独立 Python 环境（约 1.6–1.9 GB，可改用云端或系统语音）；剪映导出需本机 Python 3，自动导入仅支持 macOS/Windows。",
+    "descriptionEn": "Create styled motion videos in DeepSeek Harness from a single prompt: bundles the lovideo director preset, sidebar manager UI, and 9 tools with free platform styles from https://lovideo.ai (after sign-in; runs style package scripts locally), local Chrome and ffmpeg rendering in 16:9 / 9:16 / 3:4, offline or cloud TTS and music, style distillation from reference videos, and MP4 or Jianying project export. First-time setup downloads missing render dependencies (~150–180 MB for Chrome Headless, ffmpeg, and fonts) and the default offline TTS with an isolated Python runtime (~1.6–1.9 GB; cloud or system voices can be used instead); Jianying export requires local Python 3, with auto-import supported on macOS and Windows.",
+    "repo": "https://github.com/oceanz0312/dsh-lovideo",
+    "npm": "dsh-lovideo",
+    "version": "0.6.9",
+    "category": "agent",
+    "subcategory": "preset"
+  },
+  {
     "id": "dsh-lsp-actions",
     "name": "LSP 动作",
     "nameEn": "LSP Actions",
@@ -1935,6 +1948,19 @@
     "subcategory": "net"
   },
   {
+    "id": "dsh-net-hub",
+    "name": "网络中枢 Net Hub",
+    "nameEn": "DSH Net Hub",
+    "author": "yangdw2024",
+    "description": "零前置依赖的全栈网络与 AI 网关工作台（左侧边栏网络中枢面板 + net_hub 工具）：支持 URL/API 连通性 X 光透视、本机端口雷达（带系统进程保护的安全 Kill PID）、内置 Bearer Token 鉴权的 L7 反向代理共享器与 SSE TTFT 实时抓包、AI 端点测速、Git/npm/pnpm/pip 代理同步，以及 Clash/Mihomo 实时驾驶舱、Caddy 与 Tailscale 只读状态展示。所有高危变更均接入 ctx.approval 人工审批与会话鉴权。",
+    "descriptionEn": "Zero-dependency network and AI gateway workbench (Net Hub sidebar panel + net_hub tool): URL/API X-Ray probe, local port radar with safe PID termination, built-in Bearer-protected L7 reverse-proxy sharer with live redacted SSE/TTFT capture, AI endpoint benchmark, Git/npm/pnpm/pip dev-proxy sync, plus auto-discovered Clash/Mihomo live cockpit, Caddy, and read-only Tailscale status. All mutating/exposure agent actions require ctx.approval and session auth.",
+    "repo": "https://github.com/yangdw2024/dsh-net-hub",
+    "npm": "dsh-net-hub",
+    "version": "3.0.1",
+    "category": "utility",
+    "subcategory": "net"
+  },
+  {
     "id": "dsh-notebook-capture",
     "name": "Notebook 复现采集",
     "nameEn": "Notebook Capture",
@@ -2037,6 +2063,19 @@
     "subcategory": "external-ai"
   },
   {
+    "id": "dsh-omni-find",
+    "name": "Omni Find 无损会话搜索",
+    "nameEn": "DSH Omni Find",
+    "author": "yangdw2024",
+    "description": "基于 CSS Custom Highlight API 的无损会话内查找聚光灯搜索栏：支持拖拽与最近搜索历史、区分大小写/全词/正则模式、会话与全页范围切换、可展开命中上下文列表、流式输出实时同步及右侧迷你进度刻度条。",
+    "descriptionEn": "Non-destructive Spotlight search bar for DSH conversations using the CSS Custom Highlight API: draggable bar with recent queries, case-sensitive, whole-word, and regex modes, conversation/page scope toggle, expandable match context list, live streaming sync, and right-edge minimap markers.",
+    "repo": "https://github.com/yangdw2024/dsh-omni-find",
+    "npm": "dsh-omni-find",
+    "version": "1.1.3",
+    "category": "ui",
+    "subcategory": "chat"
+  },
+  {
     "id": "dsh-origin-rvc-check",
     "name": "原产地区域价值成分台账核对",
     "nameEn": "Origin RVC Register Check",
@@ -2074,6 +2113,17 @@
     "version": "0.8.5",
     "category": "ui",
     "subcategory": "render"
+  },
+  {
+    "id": "dsh-palate",
+    "name": "Palate 品味训练",
+    "nameEn": "Palate Design Taste",
+    "author": "guo6x",
+    "description": "会长大的设计评审品味库：13 个本地 palate_* 工具覆盖设计评审、视觉训练与参考包；只有 intake/decide 训练通道需要显式确认，palate_add/learn/seed/feedback 直接写库，所有记录随时可审计；Apple / X 参考包可选装，零运行时依赖。",
+    "descriptionEn": "A growing, auditable design-review palate for DSH: 13 local palate_* tools covering design review, visual training and reference packs. Only the intake/decide training path is confirmation-gated; palate_add/learn/seed/feedback write directly, and every record stays auditable. Apple/X reference packs are opt-in; zero runtime dependencies.",
+    "repo": "https://github.com/guo6x/dsh-palate",
+    "category": "knowledge",
+    "subcategory": "qa"
   },
   {
     "id": "dsh-paper-doc-adapter",
@@ -2232,8 +2282,8 @@
     "name": "Pilot 浏览器驾驶舱",
     "nameEn": "Pilot Browser Cockpit",
     "author": "guo6x",
-    "description": "给 agent 一双会开车的手：零依赖 CDP 浏览器操控（8 个 pilot_* 工具：导航/点击/输入/按键/JS/截图）+ Web GUI 可拖拽驾驶舱面板，无需 Playwright、无需 API key。",
-    "descriptionEn": "Give your agent hands: zero-dependency CDP browser control (8 pilot_* tools: navigate/click/type/keys/eval/screenshot) plus a draggable cockpit panel in the Web GUI - no Playwright, no API key.",
+    "description": "给 agent 一双会开车的手：零依赖 CDP 浏览器操控（17 个 pilot_* 工具覆盖导航、快照与 diff、按 ref 点击/填表/按键、等待与断言、JS/截图/下载/上传、打开与关闭）+ Web GUI 可拖拽驾驶舱面板；自动探测 Windows 上的 Edge 与 Chrome，无需 Playwright、无需 API key。",
+    "descriptionEn": "Give your agent hands: zero-dependency CDP browser control (17 pilot_* tools covering navigation, snapshots/diffs, ref-driven clicks/forms/keys, waits/asserts, JS/screenshots/download/upload and open/close) plus a draggable cockpit panel in the Web GUI; it discovers installed Edge and Chrome on Windows. No Playwright, no API key.",
     "repo": "https://github.com/guo6x/dsh-pilot",
     "category": "tools",
     "subcategory": "browser"
@@ -2315,6 +2365,19 @@
     "version": "0.5.115",
     "category": "tools",
     "subcategory": "dev"
+  },
+  {
+    "id": "dsh-plugin-marginalia",
+    "name": "旁注对话 Marginalia",
+    "nameEn": "DSH Marginalia",
+    "author": "yangdw2024",
+    "description": "右侧边栏独立旁注对话插件，实时同步主会话上下文：提供原生级对话面板、划词快捷追问浮条、模型与审批策略继承，且不污染左侧会话栏。",
+    "descriptionEn": "Isolated right-sidebar side-channel conversation synced with the active main session: native DSH chat view, selection quote popup, model and approval inheritance, and no left-sidebar clutter.",
+    "repo": "https://github.com/yangdw2024/dsh-plugin-marginalia",
+    "npm": "dsh-plugin-marginalia",
+    "version": "0.4.7",
+    "category": "ui",
+    "subcategory": "panel"
   },
   {
     "id": "dsh-plugin-restart-button",
@@ -2817,7 +2880,7 @@
     "descriptionEn": "Sidebar-foot Session ID panel: lists every session with its full id and one-click copy (browser-only and read-only, never mutates sessions).",
     "repo": "https://github.com/zhu1090093659/dsh-web/tree/main/packages/dsh-session-id",
     "npm": "@linxin666/dsh-client-ui-session-id",
-    "version": "0.4.22",
+    "version": "0.4.23",
     "category": "ui",
     "subcategory": "panel"
   },
@@ -2833,6 +2896,19 @@
     "version": "0.8.3",
     "category": "tools",
     "subcategory": "dev"
+  },
+  {
+    "id": "dsh-session-overlay",
+    "name": "会话浮窗",
+    "nameEn": "Session Overlay",
+    "author": "Wingless325",
+    "description": "仅支持 Windows 版 DeepSeek Harness 桌面端。最小化时显示进度条，展开可查看思考、工具调用和待授权请求，并直接发消息。本机缺少可用的 Electron 时，首次运行会下载约 150 MB（解压约 350 MB），也可复用已有运行时。",
+    "descriptionEn": "Requires DeepSeek Harness Desktop on Windows. A progress bar appears when DSH is minimized. Expand it to view reasoning, tool calls and pending approvals or to send a message. The first run downloads approximately 150 MB (about 350 MB unpacked) and reuses an existing runtime when available if a compatible Electron runtime is unavailable.",
+    "repo": "https://github.com/Wingless325/dsh-session-overlay",
+    "npm": "dsh-session-overlay",
+    "version": "0.1.12",
+    "category": "ui",
+    "subcategory": "panel"
   },
   {
     "id": "dsh-session-sync",
@@ -2921,7 +2997,7 @@
     "descriptionEn": "DSH skill center: browse loaded skills grouped by source (bundled / project / user / custom / runtime), with enable/disable, create and delete (move to .trash).",
     "repo": "https://github.com/wingsky-1/dsh-skill-explorer",
     "npm": "@linxin666/dsh-client-ui-skill-explorer",
-    "version": "0.4.22",
+    "version": "0.4.23",
     "category": "tools",
     "subcategory": "dev"
   },
@@ -3540,7 +3616,7 @@
     "descriptionEn": "Zero-hardcoding skill bundle and Bash/Python stdlib toolkit for SSH HPC clusters (SGE, Slurm, PBS): SSH onboarding and login-node safety rules, .fchk/.fch property parser, Gaussian 16 workflow input generator (Opt+Freq, TD-DFT, S1 opt, reorganization energy, dimer coupling), Marcus charge-transfer kinetics calculator, and 11-mode queued Multiwfn_noGUI batch runner.",
     "repo": "https://github.com/yangdw2024/hpc-quantchem-workflow",
     "npm": "@yangdw2024/hpc-quantchem-workflow",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "category": "tools",
     "subcategory": "dev"
   },
@@ -3553,7 +3629,33 @@
     "descriptionEn": "Zero-hardcoding skill bundle and Slurm scripts for university Web HPC portals (KKVIEW, Sugon AC Console, Open OnDemand, Donau, LiCO): persistent CDP browser launch and xterm.js bridging guide, read-only cluster probe, shared-account guardrails, unified submitters for Gaussian 16, ORCA, GROMACS, VASP, CP2K, and LAMMPS, plus Multiwfn/VMD ESP post-processing.",
     "repo": "https://github.com/yangdw2024/hpc-web-copilot",
     "npm": "@yangdw2024/hpc-web-copilot",
-    "version": "1.0.1",
+    "version": "1.0.2",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
+    "id": "local-browser-mcp",
+    "name": "本机浏览器桥接 MCP",
+    "nameEn": "Local Browser MCP",
+    "author": "yangdw2024",
+    "description": "通过 CDP 将 DSH 连接到本机已安装的 Chrome、Edge 或 Brave 浏览器，内置 21 个工具（含科研隔离窗口、域名最小权限拦截、链接提取与鉴权下载、Cloudflare/验证码人工接管等待及 Gemini Web 单次调用），并附带设置页浏览器切换面板。",
+    "descriptionEn": "Connects DSH to your existing local Chrome, Edge, or Brave browser over CDP with 21 native tools: isolated research profile, least-privilege domain guardrails, link extraction, confined authenticated downloads, Cloudflare/CAPTCHA human-in-the-loop waiting, Gemini Web recipe, and a Local browser settings panel.",
+    "repo": "https://github.com/yangdw2024/local-browser-mcp",
+    "npm": "local-browser-mcp",
+    "version": "0.8.2",
+    "category": "tools",
+    "subcategory": "browser"
+  },
+  {
+    "id": "omni-desktop-mcp",
+    "name": "Omni Desktop 桌面自动化 MCP",
+    "nameEn": "Omni Desktop MCP",
+    "author": "yangdw2024",
+    "description": "面向 Windows 桌面自动化的 DSH 桥接包（仅支持 Windows；macOS/Linux 为实验性桩，不支持实际控制）。本 npm 包仅含 DSH 挂载桥接与配置卡片，使用前需在系统 PATH 对应的 Python 3.10+ 环境中另行执行 `pip install \"omni-desktop-mcp[full]\"`，未安装时 MCP 工具不可用。安装后端后提供 desktop_observe、desktop_act、desktop_status 三个工具（COM UIA 增量树、PrintWindow 后台截屏、RapidOCR/WinRT OCR、OpenCV 图标匹配、SoM 网格、Macro v2 剧本、富剪贴板与 JSONL 审计）。",
+    "descriptionEn": "DSH bridge bundle for Windows desktop automation (Windows only; macOS/Linux are experimental stubs). This npm package contains only the DSH bridge and config card: you must separately install Python 3.10+ on PATH and run `pip install \"omni-desktop-mcp[full]\"` before desktop_observe, desktop_act, and desktop_status become available (COM UIA diffs, PrintWindow background capture, RapidOCR/WinRT OCR, OpenCV template matching, SoM grid, Macro v2 playbooks, rich clipboard, and JSONL audit logs).",
+    "repo": "https://github.com/yangdw2024/omni-desktop-mcp",
+    "npm": "@yangdw2024/omni-desktop-mcp",
+    "version": "0.3.1",
     "category": "tools",
     "subcategory": "dev"
   },

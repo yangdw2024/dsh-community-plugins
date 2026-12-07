@@ -1,10 +1,3 @@
-/**
- * Submission policy: blocked contributors are refused unread by the workflow.
- *
- * The tests pin the repository's own policy data and the checker exit codes
- * (3 = blocked, 2 = usage or broken policy) so a crashed checker (exit 1) can
- * never be mistaken for a blocked contributor.
- */
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'

@@ -1,11 +1,7 @@
 name: Submission policy
 
-# Refuses a submission before human review when the submitting account is on
-# the blocked list in .github/submission-policy.json.
-#
-# pull_request_target with the checkout pinned to the base commit, so the policy
-# file and checker always come from main: a fork cannot edit them, and the
-# pull request's own code is never checked out or executed here.
+# pull_request_target checks out only the base commit: a fork cannot edit the policy
+# or checker, and the pull request's own code is never executed.
 
 on:
   pull_request_target:

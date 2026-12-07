@@ -1,15 +1,7 @@
 #!/usr/bin/env node
 /**
- * submission-policy - read and evaluate .github/submission-policy.json.
- *
- * Usage:
- *   node scripts/submission-policy.mjs --login <github-login>   # exit 3 = blocked
- *   node scripts/submission-policy.mjs --list                   # print the policy
- *
- * Exit codes: 0 allowed, 3 blocked, 2 usage or malformed policy. Blocked is 3
- * and not 1 on purpose: the Node runtime exits 1 for a missing module or any
- * other uncaught error, and a caller that closes a pull request must never read
- * a crashed checker as a contributor to refuse.
+ * Exit codes: 0 allowed, 3 blocked, 2 usage or malformed policy.
+ * Blocked is not 1 so a crashed checker is never read as a refusal.
  */
 import { readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
@@ -23,7 +15,6 @@ function defaultPolicyFile() {
   const override = process.env.SUBMISSION_POLICY_FILE?.trim()
   return override ? resolve(override) : POLICY_FILE
 }
-/** Exit code for a blocked contributor. See the exit-code note above. */
 export const BLOCKED_EXIT_CODE = 3
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
 const LOGIN_RE = /^[A-Za-z0-9-]+$/
@@ -43,7 +34,6 @@ function requireDate(value, where) {
   return value
 }
 
-/** Read and validate the policy file. Throws on a malformed policy. */
 export function loadPolicy(file = defaultPolicyFile()) {
   const policy = JSON.parse(readFileSync(file, 'utf8'))
   if (policy === null || typeof policy !== 'object' || Array.isArray(policy)) {
@@ -72,7 +62,6 @@ export function loadPolicy(file = defaultPolicyFile()) {
   return policy
 }
 
-/** The blocked-contributor entry for a login, or null. Case-insensitive. */
 export function findBlockedContributor(policy, login) {
   if (typeof login !== 'string') return null
   const key = login.trim().toLowerCase()
@@ -80,7 +69,6 @@ export function findBlockedContributor(policy, login) {
   return policy.blockedContributors.find((entry) => entry.login.toLowerCase() === key) ?? null
 }
 
-/** CLI entry point; returns the process exit code. */
 export function main(argv = process.argv.slice(2)) {
   const loginFlag = argv.indexOf('--login')
   try {

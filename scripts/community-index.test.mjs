@@ -1,8 +1,3 @@
-/**
- * community-index script contract: entry validation rejects malformed
- * registrations, and the CLI gate stays green against the committed
- * community.json (the market manifest source).
- */
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
