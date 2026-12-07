@@ -34,3 +34,20 @@ pnpm community:check   # scripts/community-index.cjs --check
 
 Decision records live in [.agents/notes](.agents/notes/README.md). Read it before
 changing how entries are reviewed or merged.
+
+## Comments
+
+- Default to no comment. Keep one only when it explains a non-obvious reason,
+  invariant, compatibility or security boundary, or a tool-required directive
+  that code and types cannot express.
+- Delete comments that restate names or control flow, label sections or tests,
+  narrate history, duplicate documentation, preserve commented-out code, or
+  instruct agents about workflow. Keep retained comments current and beside the
+  code they constrain.
+- Preserve shebangs, license notices, generated-file headers, and TypeScript,
+  lint, coverage, i18n and test directives, including Given/When/Then test
+  structure markers. Never hand-edit generated or vendored comments; change the
+  owning source and regenerate.
+- Public API JSDoc is optional: retain only contract information not recoverable
+  from the signature, types or nearby tests. A TODO needs a concrete owner or
+  trigger and is removed once resolved.

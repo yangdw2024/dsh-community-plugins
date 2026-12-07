@@ -1,10 +1,6 @@
 /**
- * Minimal browser-module loader for tests: the @deepseek-ai client half
- * bundles are closure factories registered through window.__ModuleLoader__
- * (the GUI's module system). Under vitest there is no real loader, so this
- * setup provides a minimal one: factory(require) executes with a require
- * backed by Node's resolver (Node >=22.12 can require ESM). The module's
- * exports are the factory's return value (the closure's own module.exports).
+ * Provides window.__ModuleLoader__ under vitest: factories run with Node's resolver
+ * (Node >=22.12 can require ESM) and their return value becomes the module exports.
  */
 import { createRequire } from 'node:module'
 
