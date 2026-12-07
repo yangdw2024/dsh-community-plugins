@@ -2971,7 +2971,7 @@
     "descriptionEn": "Mobile PWA and IM remote control for DSH: concurrent desktop/mobile approval and question race, AES-256-GCM E2EE v2 over Fetch SSE, read-only workspace git diff review, remote session/model/permission switching, plus Bark, Telegram Bot, signed Feishu cards, and one-way WeCom Markdown push; optional git, cloudflared, or tailscale CLI.",
     "repo": "https://github.com/yangdw2024/dsh-silkline",
     "npm": "dsh-silkline",
-    "version": "0.3.1",
+    "version": "0.3.2",
     "category": "integration",
     "subcategory": "remote"
   },
