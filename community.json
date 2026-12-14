@@ -3616,7 +3616,7 @@
     "descriptionEn": "Cross-platform DSH plugin for Gaussian 16: SMILES-to-3D (RDKit), input generation, preflight/approval-gated submission, log parsing, gp doctor diagnostics, and Multiwfn/VMD post-processing. Requires local Python 3.10+ deps (pip install -r requirements.txt) and user-licensed Gaussian 16 / Multiwfn 3.8 / VMD.",
     "repo": "https://github.com/yangdw2024/gaussian-dsh-plugin",
     "npm": "@yangdw2024/gp",
-    "version": "0.9.2",
+    "version": "0.9.3",
     "category": "tools",
     "subcategory": "dev"
   },
